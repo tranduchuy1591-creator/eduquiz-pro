@@ -12362,6 +12362,7 @@
         function canUsePuterOrigin() {
 
                         return !!(window.puter?.auth && typeof window.puter.auth.isSignedIn === 'function' && window.puter.auth.isSignedIn() === true);
+        }
 
 
         function cleanupStrayPuterDialogs() {
@@ -13090,15 +13091,13 @@
 
                     ? [
 
-                                            { name: 'Pollinations OpenAI', model: 'openai', vision: false },
-
+                                                                  { name: 'Pollinations OpenAI', model: 'openai', vision: false },
                         { name: 'Pollinations Gemini', model: 'gemini', vision: false },
-
                         { name: 'Pollinations DeepSeek', model: 'deepseek', vision: false },
-
                         { name: 'Pollinations Mistral', model: 'mistral', vision: false }
-
+                    ]
                     : [
+
 
                         { name: 'Pollinations OpenAI', model: 'openai', vision: false },
 
